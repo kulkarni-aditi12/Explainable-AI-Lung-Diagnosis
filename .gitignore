@@ -1,0 +1,103 @@
+# Dataset
+data/
+
+# Virtual environments
+venv/
+segmentation_venv/
+segmentation_env311/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Secrets
+.env
+
+# Temporary files
+*.log
+
+# Generated outputs (we will select final results separately)
+outputs/
+
+# Segmentation temporary data
+segmentation_model/batch_predictions/
+segmentation_model/batch_temp/
+segmentation_model/segmented_dataset/
+segmentation_model/test_input/
+segmentation_model/test_output/
+segmentation_model/test_output_four/
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Experimental model checkpoints
+models/*.h5
+models/densenet_*.keras
+models/efficientnetb0_baseline.keras
+models/hybrid_*.keras
+models/lungai_*.keras
+
+# Keep the final model used by the application
+!models/lungai_hybrid_final_best.keras
+
+
+# Segmentation generated data
+segmentation_model/batch_predictions/
+segmentation_model/batch_temp/
+segmentation_model/segmented_dataset/
+segmentation_model/test_input/
+segmentation_model/test_output/
+segmentation_model/test_output_four/
+
+# Original dataset
+data/
+
+# Python virtual environments
+venv/
+segmentation_venv/
+segmentation_env311/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Secrets
+.env
+
+# Logs and temporary files
+*.log
+
+# Experimental model checkpoints
+models/*.h5
+models/densenet_*.keras
+models/efficientnetb0_baseline.keras
+models/hybrid_*.keras
+models/lungai_*.keras
+
+# Keep the final model used by app.py
+!models/lungai_hybrid_final_best.keras
+
+# Generated outputs
+outputs/
+
+# Segmentation generated data
+segmentation_model/batch_predictions/
+segmentation_model/batch_temp/
+segmentation_model/segmented_dataset/
+segmentation_model/test_input/
+segmentation_model/test_output/
+segmentation_model/test_output_four/
+
+# Python cache inside segmentation
+segmentation_model/**/__pycache__/
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db

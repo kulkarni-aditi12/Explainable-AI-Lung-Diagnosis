@@ -1,0 +1,26 @@
+# Dataset
+data/
+
+# Virtual environments
+venv/
+segmentation_venv/
+segmentation_env311/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+
+# Temporary files
+*.log
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

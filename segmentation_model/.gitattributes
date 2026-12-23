@@ -1,0 +1,8 @@
+segment_lung_cxr/data/weights/*.pth filter=lfs diff=lfs merge=lfs -text
+segment_lung_cxr/data/weights/*.pt filter=lfs diff=lfs merge=lfs -text
+segment_lung_cxr/data/weights/cxr_segment_3_normworgb.pt filter=lfs diff=lfs merge=lfs -text
+segment_lung_cxr/data/weights/cxr_segment_4_normworgb.pt filter=lfs diff=lfs merge=lfs -text
+segment_lung_cxr/data/weights/cxr_segment.pt filter=lfs diff=lfs merge=lfs -text
+segment_lung_cxr/data/weights/cxr_segment_0_normworgb.pt filter=lfs diff=lfs merge=lfs -text
+segment_lung_cxr/data/weights/cxr_segment_1_normworgb.pt filter=lfs diff=lfs merge=lfs -text
+segment_lung_cxr/data/weights/cxr_segment_2_normworgb.pt filter=lfs diff=lfs merge=lfs -text
